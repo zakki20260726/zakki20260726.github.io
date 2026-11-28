@@ -1,2 +1,11 @@
-# zakki20260726.github.io
-ZakkiVillage のアプリのサポートページ(support.zakkivillage.com)
+# ZakkiVillage アプリのサポート
+
+[スクショつなぎ](/shotstitch-support/)
+
+[ドット編み図メーカー](/dotknit-support/)
+
+[まんさいカレンダー](/mansai-calendar-support/)
+
+[ご当地コレクション](https://gotochi.zakkivillage.com/support)
+
+[zakkivillage.com](https://zakkivillage.com/)
