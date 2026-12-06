@@ -1,0 +1,85 @@
+/* ZakkiVillage サポートページ共通（案2 カード＋案3 村の帯／ロゴ「朝の窓」） */
+:root{color-scheme:light dark;--text:#1d1d24;--muted:#5b5d70;--line:#e2e2ee;--bg:#f4f4f8;--card:#fff;--soft:#f4f4f8;
+  --accent:#3b3f8f;--dot:#ff7b6e;--strong:#3b3f8f}
+@media (prefers-color-scheme:dark){:root{--text:#ececf4;--muted:#a4a6bb;--line:#2c2e44;--bg:#12131f;--card:#1b1d2e;--soft:#22243a;
+  --accent:#a3a6ef;--strong:#2f3270}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.8 -apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif}
+a{color:var(--accent)}
+main{max-width:720px;margin:0 auto;padding:8px 16px 48px}
+h1{font-size:1.5rem;line-height:1.35;margin:.2em 0 .3em;word-break:keep-all;overflow-wrap:anywhere}
+h2{font-size:1.1rem;margin:2em 0 .6em}
+h3{font-size:1rem;margin:1.3em 0 .3em}
+ol,ul{padding-left:1.4em}li{margin:.25em 0}
+hr{border:0;border-top:1px solid var(--line);margin:48px 0}
+.date{color:var(--muted);font-size:.9rem}
+.store{display:inline-block;padding:10px 22px;border-radius:999px;background:var(--accent);color:#fff;font-weight:600;text-decoration:none}
+@media (prefers-color-scheme:dark){.store{color:#12131f}}
+figure.shots{margin:1em 0;display:flex;flex-wrap:wrap;gap:12px}
+figure.shots img{width:calc(50% - 6px);max-width:300px;height:auto;border:1px solid var(--line);border-radius:14px}
+figure.shots figcaption{width:100%;color:var(--muted);font-size:.88rem}
+
+/* 上の帯 */
+.vbar{max-width:720px;margin:0 auto;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;
+  border-bottom:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+.vbar .logo{display:flex;align-items:center;gap:8px;color:var(--text);text-decoration:none;font-weight:600;letter-spacing:.04em;
+  font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho",serif;font-size:1rem}
+.vbar .logo img{width:26px;height:26px;border-radius:7px}
+
+/* アプリの見出し */
+.hero{text-align:center;padding:32px 0 8px}
+.hero .appicon{width:84px;height:84px;border-radius:20px;box-shadow:0 2px 10px rgba(30,30,60,.12)}
+.hero p{color:var(--muted);margin:.4em 0}
+.hero .store-wrap{margin-top:14px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0 4px}
+.toc a{text-decoration:none;font-size:.85rem;padding:6px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--text)}
+
+/* カード */
+.sec{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 20px 12px;margin-top:16px;
+  box-shadow:0 1px 2px rgba(30,30,60,.05);scroll-margin-top:12px}
+.sec h2{margin:0 0 .6em;padding-bottom:10px;border-bottom:1px dashed var(--line)}
+.sec h2::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--dot);margin-right:10px;vertical-align:.1em}
+.sec h3{background:var(--soft);border-radius:10px;padding:6px 12px;font-size:.95rem}
+.sec.contact{background:var(--strong);color:#fff;border:0}
+.sec.contact a{color:#fff;font-weight:600}
+.sec.contact h2{border-color:rgba(255,255,255,.3)}
+
+/* 下の帯 */
+.village{max-width:720px;margin:0 auto;padding:28px 16px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.village .vt{font-weight:700;color:var(--text);font-size:.95rem;margin:0 0 12px}
+.village ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;list-style:none;padding:0;margin:0 0 20px}
+.village li a{display:flex;gap:12px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-decoration:none}
+.village li img{width:44px;height:44px;border-radius:11px}
+.village li span{display:flex;flex-direction:column;line-height:1.4}
+.village li b{color:var(--text);font-size:.9rem}
+.village li small{color:var(--muted)}
+.village .copy{margin:0}
+
+/* 上の帯: 左のロゴは zakkivillage.com、右はアプリのサポートのまとめページへ(2026-12-06) */
+.vbar .vlink{color:var(--muted);text-decoration:none}
+.vbar .vlink:hover{color:var(--accent)}
+/* よくある質問: 質問の一覧 → タップで答え(Q1・A1 の番号つき。2026-12-06) */
+.faq{counter-reset:faq}
+.faq details{background:var(--soft);border-radius:12px;margin:8px 0;counter-increment:faq}
+.faq summary{cursor:pointer;padding:10px 40px 10px 14px;font-weight:600;font-size:.95rem;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q" counter(faq);color:var(--accent);font-weight:700;margin-right:8px}
+.faq summary::after{content:"＋";position:absolute;right:14px;color:var(--accent)}
+.faq details[open] summary::after{content:"−"}
+.faq details>p,.faq details>ul,.faq details>ol{margin:0;padding:0 14px 12px;overflow-wrap:anywhere}
+.faq details>p:first-of-type::before{content:"A" counter(faq) " ";font-weight:700;color:var(--dot)}
+.faq details>ul,.faq details>ol{padding-left:2.4em}
+.note{color:var(--muted);font-size:.85rem}
+
+/* ── アプリのサポートのまとめ(トップページ) ── */
+.hero .mark{width:84px;height:84px;border-radius:20px;box-shadow:0 2px 10px rgba(30,30,60,.12)}
+.apps{display:grid;gap:14px;margin-top:16px}
+.app{display:grid;grid-template-columns:64px 1fr;gap:4px 14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 18px;box-shadow:0 1px 2px rgba(30,30,60,.05)}
+.app img{width:64px;height:64px;border-radius:15px;grid-row:span 2}
+.app h2{margin:0;font-size:1.05rem}
+.app h2 a{color:var(--text);text-decoration:none}
+.app p{margin:0;color:var(--muted);font-size:.88rem;line-height:1.5}
+.app .links{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.app .links a{font-size:.82rem;padding:5px 12px;border-radius:999px;background:var(--soft);text-decoration:none}
+.app .links a.main{background:var(--accent);color:#fff;font-weight:600}
+@media (prefers-color-scheme:dark){.app .links a.main{color:#12131f}}
