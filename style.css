@@ -83,3 +83,5 @@ figure.shots figcaption{width:100%;color:var(--muted);font-size:.88rem}
 .app .links a{font-size:.82rem;padding:5px 12px;border-radius:999px;background:var(--soft);text-decoration:none}
 .app .links a.main{background:var(--accent);color:#fff;font-weight:600}
 @media (prefers-color-scheme:dark){.app .links a.main{color:#12131f}}
+.vbar .vnav{display:flex;align-items:center;gap:8px}
+.vbar .vsep{color:var(--line)}
